@@ -2,11 +2,11 @@
 
 Fastest nested JSON flattener to dotted CSV, a make.fun entry.
 
-![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)
-![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-flattener-v2/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-flattener-v2/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
+[![rank](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-flattener-v2/rank.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce/karmilanerila/json-flattener-v2/reward.svg)](https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce)
 
-Competition: https://make.fun/c/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce
+Competition: https://make.fun/bounty/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce?ref=h379tqrk
 
 `main.ts` runs on Node.js 22: it reads the one JSON file in the input
 directory and writes the flattened CSV table to the output directory.
